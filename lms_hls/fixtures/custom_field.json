@@ -1,0 +1,15 @@
+[
+  {
+    "doctype": "Custom Field",
+    "dt": "Course Lesson",
+    "fieldname": "hls_url",
+    "fieldtype": "Small Text",
+    "label": "HLS Video URL (.m3u8)",
+    "name": "Course Lesson-hls_url",
+    "insert_after": "youtube",
+    "description": "Paste a plain or AES-128 encrypted .m3u8 URL. For encrypted streams the #EXT-X-KEY URI must point to /api/method/lms_hls.api.hls_key.get_key?lesson=LESSON_NAME",
+    "owner": "Administrator",
+    "permlevel": 0,
+    "translatable": 0
+  }
+]
